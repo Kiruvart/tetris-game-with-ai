@@ -57,7 +57,7 @@ python app.py
 
 4. Tarayıcınızda şu adresi açın:
 ```
-http://localhost:5000
+http://localhost:5001
 ```
 
 ### Hızlı Başlatma (macOS/Linux)
