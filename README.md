@@ -30,7 +30,7 @@ GitHub Copilot ile geliştirilmiş basit ve eğlenceli bir Tetris oyunu.
 1. Projeyi klonlayın veya indirin:
 ```bash
 git clone <repository-url>
-cd elif-odev-ai
+cd tetris-game-with-ai
 ```
 
 2. Python sanal ortamı (virtual environment) oluşturun:
@@ -91,7 +91,7 @@ Alternatif olarak hazır script'i kullanabilirsiniz:
 ## 📁 Proje Yapısı
 
 ```
-elif-odev-ai/
+tetris-game-with-ai/
 │
 ├── app.py                  # Flask backend
 ├── requirements.txt        # Python bağımlılıkları
